@@ -4,7 +4,11 @@ on:
   push:
     branches:
       - main
+    paths:
+      - '**.md'
   pull_request:
+    paths:
+      - '**.md'
   schedule:
     # Runs once a week on Sundays to catch broken external links
     - cron: '0 0 * * 0'
@@ -14,12 +18,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: '20'
+          node-version: '24'
 
       - name: Run awesome-lint
         run: npx --yes awesome-lint
