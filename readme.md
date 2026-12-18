@@ -1,0 +1,59 @@
+# Awesome ESP32-S3 Boards [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> A curated list of custom firmwares, operating systems, and ready-to-flash projects for popular ESP32-S3 development boards.
+
+Focuses on board-specific builds and hardware-verified ports for the **Waveshare ESP32-S3-Touch-AMOLED-2.06**, **Waveshare ESP32-S3-GEEK**, **ESP32-S3 MUMA**, and **ESP32-S3-WROOM** modules.
+
+## Contents
+
+- [Waveshare ESP32-S3-Touch-AMOLED-2.06](#waveshare-esp32-s3-touch-amoled-206)
+- [Waveshare ESP32-S3-GEEK](#waveshare-esp32-s3-geek)
+- [ESP32-S3 MUMA & AI Boxes](#esp32-s3-muma--ai-boxes)
+- [ESP32-S3-WROOM & General DevKits](#esp32-s3-wroom--general-devkits)
+- [Flashing & Development Tools](#flashing--development-tools)
+
+## Waveshare ESP32-S3-Touch-AMOLED-2.06
+
+*Watch-style board featuring a 2.06-inch CO5300 AMOLED touch display, QMI8658 IMU, and audio codec.*
+
+- [Waveshare Official Examples](https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06) - Official ESP-IDF and Arduino demos, schematics, and factory firmware images.
+- [S3Watch Custom Firmware](https://github.com/shadowdark242-dev/waveshare-esp32-s3-touch-amoled-2.06-custom-firmware) - Feature-rich smartwatch OS with Wi-Fi SD file transfer, Always-On Display, and custom wallpapers.
+- [Waveshare AMOLED Smartwatch](https://github.com/robin3951/waveshare_amoled_smartwatch) - ESP-IDF and LVGL smartwatch firmware supporting notifications and step tracking via the Chronos BLE protocol.
+- [Chronos Navio](https://github.com/fbiego/chronos-navio) - Navigation-focused smartwatch UI built with LVGL for ESP32-S3 displays.
+- [Waveshare Watch RS](https://github.com/cspeer1978/waveshare-watch-rs) - `no_std` Rust smartwatch firmware written specifically for the 2.06 AMOLED board.
+- [ESP32Watch MicroPython](https://github.com/turfptax/ESP32Watch) - Pure MicroPython weather watch face with drivers for the CO5300 display, FT3168 touch, and AXP2101 PMIC.
+- [Tactility](https://github.com) - Modular operating system for ESP32 devices with official support for the Waveshare 2.06 AMOLED.
+
+## Waveshare ESP32-S3-GEEK
+
+*USB-A dongle form factor with a 1.14-inch IPS LCD, microSD slot, and UART/I2C/SWD headers.*
+
+- [Waveshare ESP32-S3-GEEK Official Repo](https://github.com/waveshareteam/ESP32-S3-GEEK) - Official Arduino, ESP-IDF, and MicroPython examples including wireless USB flash drive demos.
+- [USB Army Knife](https://github.com/i-am-shodan/USBArmyKnife) - Multi-purpose USB security and automation toolkit with prebuilt support for the ESP32-S3-GEEK.
+- [Dolos ESP32-S3-GEEK](https://github.com/at0m-b0mb/Dolos-ESP32-S3-GEEK) - Safety-gated USB-HID payload runner with on-screen controls and web-based flashing.
+- [ESP32 Bit Pirate](https://github.com) - Bus Pirate-inspired hardware debugging and protocol sniffer firmware with a dedicated GEEK build.
+
+## ESP32-S3 MUMA & AI Boxes
+
+*Audio-enabled ESP32-S3 boards designed for voice assistants and edge AI.*
+
+- [Xiaozhi ESP32](https://github.com) - Open-source AI voice chatbot firmware supporting real-time speech interaction and wake-word detection.
+
+## ESP32-S3-WROOM & General DevKits
+
+*Universal firmwares compatible with standard ESP32-S3-WROOM-1/2 modules.*
+
+- [ESP32 Marauder](https://github.com) - Suite of Wi-Fi and Bluetooth testing tools for ESP32-S3 hardware.
+- [ESP32 NAT Router](https://github.com) - Lightweight Wi-Fi range extender and NAT router firmware.
+- [MicroPython](https://github.com) - Lean Python 3 implementation for microcontrollers with full Octal-SPI PSRAM support on ESP32-S3.
+- [ESPHome](https://github.com) - YAML-configured firmware system for seamless Home Assistant integration.
+
+## Flashing & Development Tools
+
+- [ESPConnect](https://github.com) - Browser-based tool to inspect partitions, manage filesystems, and flash `.bin` files via WebSerial.
+- [esptool](https://github.com) - Official Espressif Python command-line utility for flashing and reading chip metadata.
+- [ESP Web Tools](https://github.io) - Browser-based firmware installer for hosting one-click web flashers on GitHub Pages.
+
+## Contribute
+
+Contributions welcome! Read the [contribution guidelines](contributing.md) first.
