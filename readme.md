@@ -1,4 +1,4 @@
-# Awesome ESP32-S3 Boards [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome ESP32-S3 Firmwares [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of custom firmwares, operating systems, and ready-to-flash projects for popular ESP32-S3 development boards.
 
@@ -79,13 +79,14 @@ Official links: [Website](https://www.waveshare.com/) · [Store](https://www.wav
 - [Waveshare ESP32-S3-GEEK Official Repo](https://github.com/waveshareteam/ESP32-S3-GEEK) - Official Arduino, ESP-IDF, and MicroPython examples including wireless USB flash drive demos.
 - [USB Army Knife](https://github.com/i-am-shodan/USBArmyKnife) - Multi-purpose USB security and automation toolkit with prebuilt support for the ESP32-S3-GEEK.
 - [Dolos ESP32-S3-GEEK](https://github.com/at0m-b0mb/Dolos-ESP32-S3-GEEK) - Safety-gated USB-HID payload runner with on-screen controls and web-based flashing.
-- [ESP32 Bit Pirate](https://github.com) - Bus Pirate-inspired hardware debugging and protocol sniffer firmware with a dedicated GEEK build.
+- [ESP32 Bit Pirate](https://github.com/geo-tp/ESP32-Bit-Pirate) - Bus Pirate-inspired hardware debugging and protocol sniffer firmware with a dedicated GEEK build.
+- [ESP32 NAT Router](https://github.com/nouritto/esp32-s3-geek-nat-router) - ESP32 NAT Router firmware customized for the Waveshare ESP32-S3-GEEK.
 
 ## ESP32-S3-WROOM & General DevKits
 
 *Universal firmwares compatible with standard ESP32-S3-WROOM-1/2 modules.*
 
-- [ESP32 Marauder](https://github.com) - Suite of Wi-Fi and Bluetooth testing tools for ESP32-S3 hardware.
+- [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder) - Suite of Wi-Fi and Bluetooth testing tools for ESP32-S3 hardware.
 - [ESP32 NAT Router](https://github.com/martin-ger/esp32_nat_router) - An AI-enabled NAT Router/Firewall for the ESP32.
 - [MicroPython](https://github.com) - Lean Python 3 implementation for microcontrollers with full Octal-SPI PSRAM support on ESP32-S3.
 - [ESPHome](https://github.com) - YAML-configured firmware system for seamless Home Assistant integration.
