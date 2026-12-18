@@ -7,8 +7,8 @@ Focuses on board-specific builds and hardware-verified ports for the **Waveshare
 ## Contents
 
 - [Waveshare ESP32-S3-Touch-AMOLED-2.06](#waveshare-esp32-s3-touch-amoled-206)
-- [Waveshare ESP32-S3-GEEK](#waveshare-esp32-s3-geek)
 - [ESP32-S3 MUMA & AI Boxes](#esp32-s3-muma--ai-boxes)
+- [Waveshare ESP32-S3-GEEK](#waveshare-esp32-s3-geek)
 - [ESP32-S3-WROOM & General DevKits](#esp32-s3-wroom--general-devkits)
 - [Flashing & Development Tools](#flashing--development-tools)
 
@@ -22,8 +22,16 @@ Focuses on board-specific builds and hardware-verified ports for the **Waveshare
 - [Chronos Navio](https://github.com/fbiego/chronos-navio) - Navigation-focused smartwatch UI built with LVGL for ESP32-S3 displays.
 - [Waveshare Watch RS](https://github.com/cspeer1978/waveshare-watch-rs) - `no_std` Rust smartwatch firmware written specifically for the 2.06 AMOLED board.
 - [ESP32Watch MicroPython](https://github.com/turfptax/ESP32Watch) - Pure MicroPython weather watch face with drivers for the CO5300 display, FT3168 touch, and AXP2101 PMIC.
+- [Picoware](https://github.com/jblanked/Picoware) - Custom firmware for PicoCalc, Cardputer ADV, Flipper Zero, POOM, and other ESP32/Raspberry Pi Pico devices
 - [Tactility](https://github.com/TactilityProject/Tactility) - Modular operating system for ESP32 devices with official support for the Waveshare 2.06 AMOLED.
 - [V OS](https://volosprojects.net) - A small retro desktop for ESP32-S3 boards with a screen.
+- [waveshare-watch-rs](https://github.com/infinition/waveshare-watch-rs) - 100% Rust `no_std` smartwatch firmware.
+
+## ESP32-S3 MUMA & AI Boxes
+
+*Audio-enabled ESP32-S3 boards designed for voice assistants and edge AI.*
+
+- [Xiaozhi ESP32](https://github.com) - Open-source AI voice chatbot firmware supporting real-time speech interaction and wake-word detection.
 
 ## Waveshare ESP32-S3-GEEK
 
@@ -34,20 +42,15 @@ Focuses on board-specific builds and hardware-verified ports for the **Waveshare
 - [Dolos ESP32-S3-GEEK](https://github.com/at0m-b0mb/Dolos-ESP32-S3-GEEK) - Safety-gated USB-HID payload runner with on-screen controls and web-based flashing.
 - [ESP32 Bit Pirate](https://github.com) - Bus Pirate-inspired hardware debugging and protocol sniffer firmware with a dedicated GEEK build.
 
-## ESP32-S3 MUMA & AI Boxes
-
-*Audio-enabled ESP32-S3 boards designed for voice assistants and edge AI.*
-
-- [Xiaozhi ESP32](https://github.com) - Open-source AI voice chatbot firmware supporting real-time speech interaction and wake-word detection.
-
 ## ESP32-S3-WROOM & General DevKits
 
 *Universal firmwares compatible with standard ESP32-S3-WROOM-1/2 modules.*
 
 - [ESP32 Marauder](https://github.com) - Suite of Wi-Fi and Bluetooth testing tools for ESP32-S3 hardware.
-- [ESP32 NAT Router](https://github.com) - Lightweight Wi-Fi range extender and NAT router firmware.
+- [ESP32 NAT Router](https://github.com/martin-ger/esp32_nat_router) - An AI-enabled NAT Router/Firewall for the ESP32.
 - [MicroPython](https://github.com) - Lean Python 3 implementation for microcontrollers with full Octal-SPI PSRAM support on ESP32-S3.
 - [ESPHome](https://github.com) - YAML-configured firmware system for seamless Home Assistant integration.
+- [ESPectre](https://github.com/francescopace/espectre) - Wi-Fi motion sensing platform for ESP32.
 
 ## Flashing & Development Tools
 
