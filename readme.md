@@ -22,7 +22,8 @@ Focuses on board-specific builds and hardware-verified ports for the **Waveshare
 - [Chronos Navio](https://github.com/fbiego/chronos-navio) - Navigation-focused smartwatch UI built with LVGL for ESP32-S3 displays.
 - [Waveshare Watch RS](https://github.com/cspeer1978/waveshare-watch-rs) - `no_std` Rust smartwatch firmware written specifically for the 2.06 AMOLED board.
 - [ESP32Watch MicroPython](https://github.com/turfptax/ESP32Watch) - Pure MicroPython weather watch face with drivers for the CO5300 display, FT3168 touch, and AXP2101 PMIC.
-- [Tactility](https://github.com) - Modular operating system for ESP32 devices with official support for the Waveshare 2.06 AMOLED.
+- [Tactility](https://github.com/TactilityProject/Tactility) - Modular operating system for ESP32 devices with official support for the Waveshare 2.06 AMOLED.
+- [V OS](https://volosprojects.net) - A small retro desktop for ESP32-S3 boards with a screen.
 
 ## Waveshare ESP32-S3-GEEK
 
@@ -50,9 +51,9 @@ Focuses on board-specific builds and hardware-verified ports for the **Waveshare
 
 ## Flashing & Development Tools
 
-- [ESPConnect](https://github.com) - Browser-based tool to inspect partitions, manage filesystems, and flash `.bin` files via WebSerial.
-- [esptool](https://github.com) - Official Espressif Python command-line utility for flashing and reading chip metadata.
-- [ESP Web Tools](https://github.io) - Browser-based firmware installer for hosting one-click web flashers on GitHub Pages.
+- [ESPConnect](https://thelastoutpostworkshop.github.io/ESPConnect/) - Browser-based tool to inspect partitions, manage filesystems, and flash `.bin` files via WebSerial.
+- [esptool](https://espressif.github.io/esptool-js/) - Official Espressif Python command-line utility for flashing and reading chip metadata.
+- [ESP Web Tools](https://esphome.github.io/esp-web-tools/) - Browser-based firmware installer for hosting one-click web flashers on GitHub Pages.
 
 ## Contribute
 
