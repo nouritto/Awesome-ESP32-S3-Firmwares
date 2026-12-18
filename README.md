@@ -59,8 +59,8 @@ Official links: [Website](https://www.waveshare.com/) · [Store](https://www.wav
 - [Waveshare AMOLED Smartwatch](https://github.com/robin3951/waveshare_amoled_smartwatch) - ESP-IDF and LVGL smartwatch firmware supporting notifications and step tracking via the Chronos BLE protocol.
 - [Chronos Navio](https://github.com/fbiego/chronos-navio) - Navigation-focused smartwatch UI built with LVGL for ESP32-S3 displays.
 - [ESP32Watch MicroPython](https://github.com/turfptax/ESP32Watch) - Pure MicroPython weather watch face with drivers for the CO5300 display, FT3168 touch, and AXP2101 PMIC.
-- [Launcher](https://github.com/bmorcelli/Launcher) - Firmware Launcher for ESP32 boards like: M5Stack, Lilygo, Marauder and CYD devices.
-- [Picoware](https://github.com/jblanked/Picoware) - Custom firmware for PicoCalc, Cardputer ADV, Flipper Zero, POOM, and other ESP32/Raspberry Pi Pico devices
+- [Launcher](https://github.com/bmorcelli/Launcher) - Firmware Launcher for ESP32 boards.
+- [Picoware](https://github.com/jblanked/Picoware) - Custom firmware for PicoCalc, Cardputer ADV, Flipper Zero, POOM, and other ESP32/Raspberry Pi Pico devices.
 - [Tactility](https://github.com/TactilityProject/Tactility) - Modular operating system for ESP32 devices with official support for the Waveshare 2.06 AMOLED.
 - [V OS](https://volosprojects.net) - A small retro desktop for ESP32-S3 boards with a screen.
 - [Waveshare Watch Rs](https://github.com/infinition/waveshare-watch-rs) - 100% Rust `no_std` smartwatch firmware.
@@ -68,13 +68,48 @@ Official links: [Website](https://www.waveshare.com/) · [Store](https://www.wav
 
 ## ESP32-S3 MUMA & AI Boxes
 
-*Audio-enabled ESP32-S3 boards designed for voice assistants and edge AI.*
+### Device Overview
+
+The ESP32-S3 MUMA is a compact, pocket-sized AI voice assistant and IoT development board built around the ESP32-S3-WROOM-1-N16R8 module. It comes in a pre-assembled enclosure with a 1.54-inch IPS LCD (available in touch and non-touch variants), onboard microphone, speaker, microSD slot, and battery charging support—making it a popular target for XiaoZhi AI voice chat firmwares.
+
+Reference links: [Spotpear Wiki](https://spotpear.com/wiki/ESP32-S3-AI-1.54-inch-LCD-Display-TouchScreen-N16R8-muma-DeepSeek.html) · [XiaoZhi Technical Specs](https://xiaozhi.dev/en/docs/esp32/technical-specs/)
+
+| Spec | Details |
+| :--- | :--- |
+| **MCU** | ESP32-S3-WROOM-1-N16R8 (Dual-core Xtensa LX7, up to 240 MHz) |
+| **Flash / PSRAM** | 16 MB / 8 MB (Octal SPI) |
+| **Display** | ST7789 1.54" IPS LCD, 240×240 (Touch & Non-touch variants) |
+| **Audio Input** | Onboard digital MEMS microphone (I2S) |
+| **Audio Output** | Onboard speaker + amplifier |
+| **Memory** | Micro SD (TF) card slot |
+| **Wireless** | 2.4 GHz Wi-Fi (802.11 b/g/n) + Bluetooth 5 (LE) |
+| **Power** | USB Type-C + 3.7V Li-Po battery support with charging indicator |
+| **Controls** | Power button + Wake/Boot button |
+
+## Projects & Examples
 
 - [Xiaozhi ESP32](https://github.com) - Open-source AI voice chatbot firmware supporting real-time speech interaction and wake-word detection.
 
 ## Waveshare ESP32-S3-GEEK
 
-*USB-A dongle form factor with a 1.14-inch IPS LCD, microSD slot, and UART/I2C/SWD headers.*
+### Device Overview
+
+The ESP32-S3-GEEK is a USB-dongle style development board designed by Waveshare for hardware debugging, protocol exploration, and wireless USB tools. Based on the ESP32-S3RH2 chip, it integrates a male USB-A connector, a 1.14-inch IPS LCD screen, a microSD card slot, and exposed UART, I2C, and GPIO headers inside a white plastic enclosure.
+
+Official links: [Website](https://www.waveshare.com/esp32-s3-geek.htm) · [Docs](https://docs.waveshare.com/ESP32-S3-GEEK) · [Schematic](https://files.waveshare.com/wiki/ESP32-S3-GEEK/ESP32-S3-GEEK-Schematic1.pdf)
+
+| Spec | Details |
+| :--- | :--- |
+| **MCU** | ESP32-S3RH2 (Dual-core Xtensa LX7, up to 240 MHz) |
+| **Flash / PSRAM** | 16 MB / 2 MB |
+| **Display** | ST7789 1.14" IPS LCD, 240×135 (65K colors) |
+| **USB Interface** | Onboard USB-A male port (Native USB / Serial / JTAG) |
+| **Expansion Ports** | 3-pin UART (`RX:44, TX:43`), 4-pin I2C (`SDA:16, SCL:17`), 3-pin GPIO (`13, 14, 6`) |
+| **Memory** | Micro SD (TF) card slot |
+| **Wireless** | 2.4 GHz Wi-Fi (802.11 b/g/n) + Bluetooth 5 (LE) |
+| **Controls** | BOOT button (`GPIO0`) |
+
+## Projects & Examples
 
 - [Waveshare ESP32-S3-GEEK Official Repo](https://github.com/waveshareteam/ESP32-S3-GEEK) - Official Arduino, ESP-IDF, and MicroPython examples including wireless USB flash drive demos.
 - [USB Army Knife](https://github.com/i-am-shodan/USBArmyKnife) - Multi-purpose USB security and automation toolkit with prebuilt support for the ESP32-S3-GEEK.
