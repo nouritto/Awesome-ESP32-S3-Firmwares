@@ -33,6 +33,17 @@ Focuses on board-specific builds and hardware-verified ports for the **Waveshare
 | **Memory** | Micro SD slot |
 | **Power** | AXP2101 |
 
+## Official Resources
+
+### Official Firmware
+- [Firmware](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06/Instructions-For-Use) - Factory firmware.
+
+### Board Support Packages
+
+- [waveshare/esp32_s3_touch_amoled_2_06](https://components.espressif.com/components/waveshare/esp32_s3_touch_amoled_2_06) - ESP-IDF board support package.
+
+## Projects & Examples
+
 ### Official Examples
 - [Waveshare Official Examples](https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06) - Official ESP-IDF and Arduino demos, schematics, and factory firmware images.
 
