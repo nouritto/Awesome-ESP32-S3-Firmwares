@@ -16,8 +16,6 @@ Focuses on board-specific builds and hardware-verified ports for the **Waveshare
 - [ESP32-S3-WROOM & General DevKits](#esp32-s3-wroom--general-devkits)
 - [Flashing & Development Tools](#flashing--development-tools)
 
----
-
 ## Waveshare ESP32-S3-Touch-AMOLED-2.06
 
 ### Device Overview
@@ -43,12 +41,13 @@ Focuses on board-specific builds and hardware-verified ports for the **Waveshare
 - [S3Watch Custom Firmware](https://github.com/shadowdark242-dev/waveshare-esp32-s3-touch-amoled-2.06-custom-firmware) - Feature-rich smartwatch OS with Wi-Fi SD file transfer, Always-On Display, and custom wallpapers.
 - [Waveshare AMOLED Smartwatch](https://github.com/robin3951/waveshare_amoled_smartwatch) - ESP-IDF and LVGL smartwatch firmware supporting notifications and step tracking via the Chronos BLE protocol.
 - [Chronos Navio](https://github.com/fbiego/chronos-navio) - Navigation-focused smartwatch UI built with LVGL for ESP32-S3 displays.
-- [Waveshare Watch RS](https://github.com/cspeer1978/waveshare-watch-rs) - `no_std` Rust smartwatch firmware written specifically for the 2.06 AMOLED board.
 - [ESP32Watch MicroPython](https://github.com/turfptax/ESP32Watch) - Pure MicroPython weather watch face with drivers for the CO5300 display, FT3168 touch, and AXP2101 PMIC.
+- [Launcher](https://github.com/bmorcelli/Launcher) - Firmware Launcher for ESP32 boards like: M5Stack, Lilygo, Marauder and CYD devices.
 - [Picoware](https://github.com/jblanked/Picoware) - Custom firmware for PicoCalc, Cardputer ADV, Flipper Zero, POOM, and other ESP32/Raspberry Pi Pico devices
 - [Tactility](https://github.com/TactilityProject/Tactility) - Modular operating system for ESP32 devices with official support for the Waveshare 2.06 AMOLED.
 - [V OS](https://volosprojects.net) - A small retro desktop for ESP32-S3 boards with a screen.
-- [waveshare-watch-rs](https://github.com/infinition/waveshare-watch-rs) - 100% Rust `no_std` smartwatch firmware.
+- [Waveshare Watch Rs](https://github.com/infinition/waveshare-watch-rs) - 100% Rust `no_std` smartwatch firmware.
+- [Waveshare Watch RS](https://github.com/cspeer1978/waveshare-watch-rs) - 100% Rust `no_std` Rust smartwatch firmware written specifically for the 2.06 AMOLED board.
 
 ## ESP32-S3 MUMA & AI Boxes
 
