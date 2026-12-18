@@ -20,6 +20,10 @@ Focuses on board-specific builds and hardware-verified ports for the **Waveshare
 
 ### Device Overview
 
+The ESP32-S3-Touch-AMOLED-2.06 is a high-performance, wearable watch-style development board designed by Waveshare. Based on the ESP32-S3R8 microcontroller, it integrates a 2.06inch capacitive touch AMOLED display, a 6-axis IMU, an RTC, an audio codec, power management, and a TF card slot. It comes with a custom case and a detachable strap, making it ideal for wearable device prototyping, functional verification, and interactive application development.
+
+Official links: [Website](https://www.waveshare.com/) · [Store](https://www.waveshare.com/esp32-s3-touch-amoled-2.06.htm) · [Docs](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06)
+
 | Spec | Details |
 |------|---------|
 | **MCU** | ESP32 S3 |
