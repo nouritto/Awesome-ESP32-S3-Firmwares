@@ -11,6 +11,8 @@ Focuses on board-specific builds and hardware-verified ports for the **Waveshare
 ## Contents
 
 - [Waveshare ESP32-S3-Touch-AMOLED-2.06](#waveshare-esp32-s3-touch-amoled-206)
+  - [Device Overview](#device-overview)
+  - [Projects & Examples](#projects--examples)
 - [ESP32-S3 MUMA & AI Boxes](#esp32-s3-muma--ai-boxes)
 - [Waveshare ESP32-S3-GEEK](#waveshare-esp32-s3-geek)
 - [ESP32-S3-WROOM & General DevKits](#esp32-s3-wroom--general-devkits)
