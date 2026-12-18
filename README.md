@@ -5,6 +5,7 @@
 [![ESP32](https://img.shields.io/badge/chip-ESP32_S3-red)](https://www.espressif.com/en/products/socs)
 [![Framework](https://img.shields.io/badge/framework-ESP--IDF%20%7C%20Arduino-blue)](#firmware--sdks)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
+[![Lint](https://github.com/nouritto/Awesome-ESP32-S3-Firmwares/actions/workflows/main.yml/badge.svg)](https://github.com/nouritto/Awesome-ESP32-S3-Firmwares/actions/workflows/main.yml)
 
 Focuses on board-specific builds and hardware-verified ports for the **Waveshare ESP32-S3-Touch-AMOLED-2.06**, **Waveshare ESP32-S3-GEEK**, **ESP32-S3 MUMA**, and **ESP32-S3-WROOM** modules.
 
